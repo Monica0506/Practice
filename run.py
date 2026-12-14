@@ -5,3 +5,5 @@ message = "hello world"
 print(message)
 a = "i need"
 print(a)
+my = "hello world"
+print(my)
