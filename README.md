@@ -24,9 +24,16 @@ git push origin master
 
 git pull origin master
 ```
+
+```
 ##Python Foundation:
 
 -primitive variables
+-functions
+-objects
 -class
 -loop
+operation & conditions
 -deep dive to classes
+
+```
