@@ -29,3 +29,19 @@ print(course)
 
 
 print("=======boolean====")
+
+# function>type() input() bool() int() str()
+y = input("Gove your value for Y: ")
+print("y:", y)
+
+result = y.isnumeric()
+print(result)
+
+# TRUTHY VS FALSY value
+# TRUTHY >TRUE 100 -100 'MIT'
+# FALSY >False 0 '' None
+
+test_falsy = "" or False or None or 0 or 100
+print("THE FALSY:", bool(test_falsy))
+test_truthy = "MIT"
+print("test_truthy:", bool(test_truthy))
