@@ -38,10 +38,17 @@ car_dict = dict(name="tayota", year=2026, electric=True)
 
 try:
     print("passed here")
+    a = car_dict.speed
     result = car_dict["origin"]
     print(result)
 except KeyError as err:
     print("no origin state property found:", err)
+
+except Exception as err:
+    print("Error is ", err)
+
+except AttributeError as err:
+    print("no speed  attribute property found:", err)
 else:
     print("exexuted successfully without errors")
 finally:
