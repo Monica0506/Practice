@@ -27,6 +27,10 @@ class Person:
     def say_age(self):
         print(f"{self.name} says i am {self.age}!")
 
+    @classmethod
+    def explain(cls):
+        print("Class:static")
+
 
 person1 = Person("Justin", 25)
 person2 = Person("Murtin", 35)
@@ -45,3 +49,45 @@ print("=====ordinary va static properties")
 # state static
 new_message = Person.message
 print(new_message)
+
+
+Person.explain()
+
+
+class Car:
+    # state
+    description = "this class makes cars"
+
+    # constructor
+    def __new__(cls, *args):
+        print("*-new-*")
+        return super().__new__(cls)
+
+    def __init__(self, name, year):
+        self.name = name
+        self.year = year
+
+    # method
+    def start_engine(self):
+        print(f"{self.name} has been started")
+
+    def stop_engine(self):
+        print(f"{self.name}engine has been stopeed")
+
+    def __str__(self):
+        return f"{self.name} was produced in {self.year} year"
+
+    def __call__(self, *args, **kwds):
+        print("bu uje function")
+     def __add__(self, other):
+         print()  
+
+my_car = Car("ferrari", 2025)
+my_car.start_engine()
+my_car.stop_engine()
+
+print("=====")
+ur_car = Car("tayota", 2026)
+print(ur_car)
+
+ur_car()  # as a function
