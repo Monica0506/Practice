@@ -55,3 +55,15 @@ def give_greet(name, age=26):
 # keywords is not important  i think
 result3 = give_greet(name="justin", age=28)
 print("result3", result3)
+
+print("=====scope======")
+
+b = 100
+
+
+def calculate(a, b):
+    c = a * b
+    print(f"the c value is {c}")
+
+
+calculate(5, 50)
