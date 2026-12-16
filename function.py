@@ -10,14 +10,14 @@ print("=====DEFIN VS CALL======")
 # function - reusable block of code
 # instead of using {} blocks as java python uses indentation
 
-
+#!!!!!!
 # DEFINE - BUILD parametr
 # def greet(smth):
 #   pass
 
 
 def greet(a):
-    print(f"how do you do , {a}")
+    pass
 
 
 # CALL-execute (arguments)
@@ -53,16 +53,16 @@ def give_greet(name, age=26):
 
 
 # keywords is not important  i think
-result3 = give_greet(name="justin", age=28)
+result3 = give_greet(age=28, name="Martin")
 print("result3", result3)
 
 print("=====scope======")
 
-b = 100
+b = 100  # 3
 
 
-def calculate(a, b):
-    c = a * b
+def calculate(a, b):  # 2
+    c = a * b  # 1
     print(f"the c value is {c}")
 
 

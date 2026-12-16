@@ -1,6 +1,13 @@
 print("====iterable objects and range======")
 
-# Iterable objects => string dict tuple list range map filter
+# Iterable objects => string
+#  dict
+# tuple= ( banana, apple , orange) color(255, 0, 0)
+
+# list []
+#  range [0, 10)
+#  map
+#  filter
 
 range_obj = range(3)  # [0,3)
 print("range_obj:", range_obj)
