@@ -29,3 +29,20 @@ print("result1", result1)
 
 result2 = math.ceil(12.12)
 print(result2)
+
+
+print("=====error handling=====")
+
+car_dict = dict(name="tayota", year=2026, electric=True)
+
+
+try:
+    print("passed here")
+    result = car_dict["origin"]
+    print(result)
+except KeyError as err:
+    print("no origin state property found:", err)
+else:
+    print("exexuted successfully without errors")
+finally:
+    print("final closing logic")
