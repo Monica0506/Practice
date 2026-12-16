@@ -11,7 +11,7 @@ print("=====DEFIN VS CALL======")
 # instead of using {} blocks as java python uses indentation
 
 
-# DEFINE - BUILD
+# DEFINE - BUILD parametr
 # def greet(smth):
 #   pass
 
@@ -20,7 +20,7 @@ def greet(a):
     print(f"how do you do , {a}")
 
 
-# CALL-execute
+# CALL-execute (arguments)
 greet("Martin")  # satrma satr tushmasa call ishlamaydi
 
 
@@ -42,3 +42,16 @@ def greetings(c):
 
 result2 = greetings("justin")
 print(result2)
+
+
+print("=====keywords and defaults arguments======")
+
+
+def give_greet(name, age=26):
+    print("give_greet is executed")
+    return f"hi {name}, u are {age} years old"
+
+
+# keywords is not important  i think
+result3 = give_greet(name="justin", age=28)
+print("result3", result3)
